@@ -1,0 +1,400 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #471210;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+header {
+    background: linear-gradient(100deg, #a21515, #3c0808);
+    color: white;
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffc301;
+}
+
+.brand small {
+    display: block;
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 14px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+.button {
+    display: inline-block;
+    background-color: #ffc301;
+    color: #3c0808;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 16px;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+button:hover,
+.button:hover {
+    background-color: #ebd3af;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.hero,
+.banner {
+    background: linear-gradient(110deg, #ad2c27, #471210);
+    color: #ebd3af;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.hero {
+    padding: 45px 20px;
+    min-height: 50vh;
+}
+
+.hero h1,
+.banner h1 {
+    font-size: 65px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.hero p,
+.banner p {
+    color: white;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.hero-image {
+    display: block;
+    width: 350px;
+    max-width: 90%;
+    margin: 15px auto;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 22px 15px;
+}
+
+.toolbar .active {
+    background-color: #a21515;
+    color: white;
+}
+
+input[type="search"],
+select {
+    padding: 10px;
+    border: 1px solid #ad2c27;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    padding: 15px 20px;
+}
+
+.product {
+    background: linear-gradient(140deg, #ad2c27, #471210);
+    color: white;
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 9px;
+    transition: 0.2s;
+}
+
+.product:hover {
+    transform: translateY(-3px);
+}
+
+.product h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.product img {
+    width: 100%;
+    height: 145px;
+    object-fit: contain;
+}
+
+.product strong {
+    color: #ffc301;
+    font-size: 14px;
+}
+
+.product button {
+    font-size: 12px;
+    padding: 9px 14px;
+}
+
+.content {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.cart-row {
+    background: linear-gradient(140deg, #ad2c27, #471210);
+    color: white;
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cart-row span {
+    flex: 1;
+    min-width: 150px;
+}
+
+.cart-row img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.payment {
+    background: linear-gradient(140deg, #ad2c27, #471210);
+    color: white;
+    border-radius: 18px;
+    padding: 18px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.payment span {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.payment img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.payment input {
+    accent-color: #ffc301;
+    cursor: pointer;
+}
+
+.summary {
+    background: linear-gradient(140deg, #ad2c27, #471210);
+    color: white;
+    border-radius: 18px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+.summary h2 {
+    margin-top: 5px;
+}
+
+.bandeiras {
+    width: 320px;
+    max-width: 100%;
+    display: block;
+    margin: 25px auto;
+}
+
+.payment-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+dialog {
+    border: none;
+    border-radius: 20px;
+    padding: 22px;
+    width: 600px;
+    max-width: 95%;
+    max-height: 90vh;
+    color: #471210;
+    font-size: 14px;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#flavors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-height: 230px;
+    overflow: auto;
+    margin: 15px 0;
+    padding: 8px;
+    font-size: 13px;
+}
+
+#flavors label {
+    cursor: pointer;
+}
+
+#flavors input:disabled {
+    cursor: not-allowed;
+}
+
+#error {
+    color: #a21515;
+}
+
+#successDialog {
+    max-width: 420px;
+    text-align: center;
+}
+
+.success-content {
+    padding: 20px;
+}
+
+.success-icon {
+    background-color: #198754;
+    color: white;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin: 0 auto 20px;
+}
+
+.success-content h2 {
+    font-size: 26px;
+}
+
+.success-content p {
+    margin-bottom: 25px;
+}
+
+footer {
+    background: linear-gradient(100deg, #a21515, #3c0808);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 1000px) {
+
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 750px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .product {
+        padding: 12px;
+    }
+
+    .product img {
+        height: 125px;
+    }
+
+    .product h2 {
+        font-size: 16px;
+    }
+
+    .hero h1,
+    .banner h1 {
+        font-size: 45px;
+    }
+
+    #flavors {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+}
